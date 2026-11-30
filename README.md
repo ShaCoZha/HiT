@@ -1,5 +1,3 @@
-# HiT: Human Inertial Transformer
+# HiT
 
-The project page is at https://spice-lab.org/projects/HiT/.
-
-`index.html` and `404.html` here only redirect the old address (shacozha.github.io/HiT) to it.
+The project page is offline for now.
